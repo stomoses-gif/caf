@@ -1,0 +1,6 @@
+{
+  "name": "Claire Aid Foundation",
+  "description": "Empowering and inspiring vulnerable communities in Plateau State, Nigeria through quality education, trauma healing, and humanitarian relief.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
